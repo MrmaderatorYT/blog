@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Writeup - CTF Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Marked.js for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- DOMPurify for sanitizing HTML (security best practice) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.6/purify.min.js"></script>
+    <!-- Highlight.js for code syntax highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/tokyo-night-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body class="post-page">
+    <header>
+        <div class="container">
+            <h1><a href="index.html">~/ctf-writeups_$ <span class="cursor">_</span></a></h1>
+            <nav>
+                <a href="index.html">[ Home ]</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="post-meta" class="post-meta"></div>
+        <article id="post-content" class="markdown-body">
+            <div class="loading">Decrypting writeup...</div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><a href="index.html">cd ..</a></p>
+            <p>&copy; 2026 CTF Player</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            loadPost();
+        });
+    </script>
+</body>
+</html>

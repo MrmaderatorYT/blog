@@ -1,0 +1,35 @@
+[
+
+    {
+        "id": "pyramid1",
+        "title": "Reverse - Pyramid 1",
+        "summary": "Аналіз та розв'язок задачі Pyramid 1.",
+        "date": "2026-07-15",
+        "category": "Reverse",
+        "tags": ["reverse-engineering", "crackme"]
+    },
+    {
+        "id": "pyramid2",
+        "title": "Reverse - Pyramid 2",
+        "summary": "Аналіз та розв'язок задачі Pyramid 2.",
+        "date": "2026-07-15",
+        "category": "Reverse",
+        "tags": ["reverse-engineering", "crackme"]
+    },
+    {
+        "id": "reverse_2",
+        "title": "Reverse 2 - ransomware1",
+        "summary": "Аналіз алгоритму шифрування ransomware1.",
+        "date": "2026-07-15",
+        "category": "Reverse",
+        "tags": ["reverse-engineering", "ransomware", "crypto"]
+    },
+    {
+        "id": "reverse_3",
+        "title": "Reverse 3 - ransomware2",
+        "summary": "Аналіз алгоритму шифрування ransomware2.",
+        "date": "2026-07-15",
+        "category": "Reverse",
+        "tags": ["reverse-engineering", "ransomware", "crypto"]
+    }
+]
